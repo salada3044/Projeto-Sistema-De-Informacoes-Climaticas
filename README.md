@@ -53,6 +53,4 @@ O sistema recebe o nome de uma cidade digitado pelo usuário, realiza uma requis
 - Sublime Text
 - Compilação manual via terminal
 
----
 
-## 📁 Estrutura do Projeto
