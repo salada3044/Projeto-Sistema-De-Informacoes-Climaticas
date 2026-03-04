@@ -6,7 +6,7 @@ Este projeto consiste em uma aplicação Java desenvolvida para consultar dados 
 
 O sistema recebe o nome de uma cidade digitado pelo usuário, realiza uma requisição HTTP utilizando `HttpClient` (Java 11+) e processa a resposta em formato JSON para exibir as informações meteorológicas no terminal.
 
-<img src="Projeto Informações CLimáticas.png"/>
+<img src="img/Projeto Informações Climáticas.png"/>
 
 ---
 
